@@ -1,4 +1,5 @@
 /data/software/ossutil-v1.7.15-linux-amd64/ossutil64  sync \
+  -u --checkpoint-dir ./checkpoint \
   -c .ossutilconfig \
   -f \
   oss://xxxxxxxxxxx/data/test \
@@ -14,6 +15,7 @@
 #endpoint=oss-cn-beijing.aliyuncs.com
 
 ossutil sync \
+-u --checkpoint-dir ./checkpoint \
  -i xxxx \
  -k yyyy \
  -e  oss-cn-beijing.aliyuncs.com \
